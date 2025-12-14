@@ -4,6 +4,7 @@ public class Main {
 	
 	public static void main (String[] args) {
 		
+		/*
 		AgendaContatos agendaContatos = new AgendaContatos();
 		
 		agendaContatos.adicionarContato("Elisa Torres", 98762146);
@@ -16,6 +17,28 @@ public class Main {
 		agendaContatos.pesquisarPorNome("Elisa");
 		agendaContatos.pesquisarPorNome("Fernanda");
 		agendaContatos.atualizarNumeroContato("Ana Silva", 996487329);
+		*/
+		
+		ListaTarefas listaTarefas = new ListaTarefas();
+		
+		listaTarefas.adicionarTarefa("Limpar casa");
+		listaTarefas.adicionarTarefa("Limpar casa");
+		listaTarefas.adicionarTarefa("Lavar louça");
+		listaTarefas.adicionarTarefa("Lavar a área");
+		listaTarefas.adicionarTarefa("Arrumar o guarda roupa");
+		listaTarefas.exibirTarefas();
+		
+		listaTarefas.removerTarefa("Lavar a área");
+		listaTarefas.removerTarefa("Limpar fogão");
+		listaTarefas.exibirTarefas();
+		
+		listaTarefas.contarTarefas();
+		
+		listaTarefas.obterTarefasConcluidas();
+		listaTarefas.marcarTarefaConcluida("Limpar casa");
+		listaTarefas.obterTarefasPendentes();
+		listaTarefas.obterTarefasConcluidas();
+		listaTarefas.limparListaTarefas();
 	}
 
 }
